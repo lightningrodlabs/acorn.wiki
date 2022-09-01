@@ -1,4 +1,4 @@
-# Acorn (or Squirrel) Original Concept Vision (2018)
+# Acorn (or Squirrel)
 An Agile Development Pattern for Distributed Teams 
 
 using State-of-Affairs trees.
@@ -35,23 +35,31 @@ Acorn is built out of the following core notions:
 
 3. **Verbs:** We talk about modifying the tree using these verbs:
 
-    5. **Intend** (+U): To intend is to add nodes to the tree, to declare our intended vision of what the world will look like.  Such nodes will almost always start as Unknowns, thus we denote this with +U.
+    1. **Intend** (+U): To intend is to add nodes to the tree, to declare our intended vision of what the world will look like.  Such nodes will almost always start as Unknowns, thus we denote this with +U. [Figure 1]
 
+    2. **Breakdown** (U->U*): Initially it’s usually fairly simple to break down an intention of unknown complexity to a number of smaller unknowns, thus we denote this as a transformation: U->U* [Figure 2]
+
+    3. **Understand** (U-> B+S*): At some point we are able to flesh out an intention into a set of leaves which are all Smalls.  At this point we can say we have understood the complexity of the intention, so we convert the Unknown to a Big and we denote this with the transform: U-> B+S* [Figure 3]
+
+    4. **Reduce** (-S):  Reducing the tree is to do the work described in a Small thus we denote it with -S or subtracting Smalls from the tree (by marking them as done).  Some renderings could just hide them, others could show them in a different color. [Figure 4]
+
+    5. **Prune** -x*: Pruning is when we realize that we were wrong (for whatever reason) and that we don’t actually want to retract an intention so we cut it from the tree and denote this as -x because it could be any set of nodes or branch.
+
+    6. **Arrange**: It can be useful to display a tree by ordering the nodes from left-to-right by Importance or Priority.  Thus you can think of prioritizing as arranging the tree. 
+
+_Figure 1_
 ![image](https://user-images.githubusercontent.com/53795528/188000760-29c751a4-50d4-4f1d-9913-ca6c2b2d10ac.png)
 
-    6. **Breakdown** (U->U*): Initially it’s usually fairly simple to break down an intention of unknown complexity to a number of smaller unknowns, thus we denote this as a transformation: U->U*
-
+_Figure 2_
 ![image](https://user-images.githubusercontent.com/53795528/188000842-a8cd8565-a543-4dee-b692-809db8e84a8c.png)
 
-    7. **Understand** (U-> B+S*): At some point we are able to flesh out an intention into a set of leaves which are all Smalls.  At this point we can say we have understood the complexity of the intention, so we convert the Unknown to a Big and we denote this with the transform: U-> B+S*![State of Affairs branch with three smalls](branch_three_smalls.png)
+_Figure 3_
+![image](https://user-images.githubusercontent.com/53795528/188002892-c9b1a128-c9dc-4c9b-94c6-71254be78507.png)
 
-    8. **Reduce** (-S):  Reducing the tree is to do the work described in a Small thus we denote it with -S or subtracting Smalls from the tree (by marking them as done).  Some renderings could just hide them, others could show them in a different color.
-
+_Figure 4_
 ![image](https://user-images.githubusercontent.com/53795528/188000886-471dcfb8-e906-4ae0-8f01-19a67d20cec7.png)
 
-    9. **Prune** -x*: Pruning is when we realize that we were wrong (for whatever reason) and that we don’t actually want to retract an intention so we cut it from the tree and denote this as -x because it could be any set of nodes or branch.
 
-    10. **Arrange**: It can be useful to display a tree by ordering the nodes from left-to-right by Importance or Priority.  Thus you can think of prioritizing as arranging the tree. 
 
 4. **Prediction:**  There are a number of opportunities for measuring the evolution of the tree that will enable the team to make useful predictions:
 
@@ -61,12 +69,13 @@ Acorn is built out of the following core notions:
 
     12. The squirrellers (i.e who’s doing the work)
 
-    13. A hypothesis (an idea of what the exploration is intended to answer).
+    13. A hypothesis (an idea of what the exploration is intended to answer). [Figure 5]
 
     14. A time-frame (how long the squirrel is expected to run)
 
     15. An outcome (when complete)
 
+_Figure 5_
 ![image](https://user-images.githubusercontent.com/53795528/188001099-4b301b34-f134-4a39-8466-9d9ccd35c2b4.png)
 
 This allows us at a glance to see who’s working on what and a sense of what they intend to accomplish in regard to the given intention.  The framing of hypothesis and outcome, allows us another opportunity for self-reflection, and we can check our hypothesis against outcomes.  We create Squirrels for three of our verbs that are important to measure:
@@ -75,7 +84,7 @@ This allows us at a glance to see who’s working on what and a sense of what th
 
 * Breakdown and Understanding: where the hypothesis is an approach to converting the Unknown to Bigs & Smalls.  This may take the form of a coding Spike, of doing research into available crates, algorithm design, meetings, etc.  The main point about documenting Understanding as a Squirrel is that it communicates to the team in our embodied form what’s happening, regarding understanding complexity as well as an estimated time frame for completing that understanding
 
-[Commentary: In designing Acorn, one of the key problems we wanted to overcome was the lack of satisfactory agility in the Scrum process for discovery and understanding of complexity. In Scrum this would typically happen during Sprint Planning, when the whole team takes the prioritized backlog and moves a subset of the tickets into the Sprint which then the whole team commits to work on to completion.  In our context, because of the distributed multi-time-zone nature of the team, sprint planning was difficult to achieve and this whole-team start stop did not work well. So one way of understanding Squirrels is to regard them as *mini sprints* for subsets of the team that are created to communicate with the rest of the team and thus enable holopticism and feedback. ] 
+[Commentary: In designing Acorn, one of the key problems we wanted to overcome was the lack of satisfactory agility in the Scrum process for discovery and understanding of complexity. In Scrum this would typically happen during Sprint Planning, when the whole team takes the prioritized backlog and moves a subset of the tickets into the Sprint which then the whole team commits to work on to completion.  In our context, because of the distributed multi-time-zone nature of the team, sprint planning was difficult to achieve and this whole-team start stop did not work well. So one way of understanding Squirrels is to regard them as *mini sprints* for subsets of the team that are created to communicate with the rest of the team and thus enable holopticism and feedback.]
 
 ### Practice
 
@@ -95,7 +104,7 @@ Using the notions described above, it’s pretty easy for a distributed team to 
 
 # ![image](https://user-images.githubusercontent.com/53795528/188001482-5ead06be-8bf1-4105-a32c-264f6a544152.png)
 
-Note from the Hodl-Podl
+### Note from the Hodl-Podl (Holochain Dev Team Meeting)
 
 #### Aperspectival OpenSource Coordination
 
